@@ -1,0 +1,14 @@
+---
+title: "Public Notes"
+listing:
+  contents: [post,posts]
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: false
+---
+
+Now generated with quarto. [Add or edit posts on github here](https://github.com/hakyimlab/web-lab-notes-quarto)
